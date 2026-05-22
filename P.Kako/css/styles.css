@@ -1,0 +1,90 @@
+html {
+    font-family: Helvetica;
+    background-color: #ddd;
+}
+
+.container {
+    max-width: 1400px;
+    background-color: #fff;
+    position: relative;
+    margin: 60px auto;
+    padding: 30px 60px;
+
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.header {
+    text-align: center;
+
+}
+
+main-title {
+    font-size: 50px;
+}
+
+main-paragraph {
+    font-style: italic;
+}
+
+/*Imagem Destaque*/
+.fetured-image {
+   text-align: center;
+   margin-top: 30px;
+}
+
+/*Biografia*/
+
+.biography-container {
+    padding: 20px 0;
+    margin: 20px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+ 
+}
+
+/*Quotes*/
+
+.quotes-container {
+    background-color: #ddd;
+    padding: 30px;
+}
+
+.quotes-container blockquote {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.quotes-container p {
+    font-style: italic;
+}
+
+/*curiosidades*/
+
+.curiosities-container {
+    margin: 20px 0;
+    padding: 20px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;
+}
+
+.curiosities-container li {
+    height: 25px;
+}
+
+.biography-container li {
+    height: 25px;
+}
+
+/* imagem bold */
+
+.featured-image {
+    font-weight: bold;
+    text-align: center;
+}
+
+.legend {
+    color: #8f8585;
+}
